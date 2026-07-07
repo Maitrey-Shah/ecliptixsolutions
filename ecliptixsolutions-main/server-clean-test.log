@@ -1,0 +1,5 @@
+
+> ecliptix-local-mirror@1.0.0 dev
+> node tools/serve-static.mjs
+
+Local mirror running at http://127.0.0.1:5174/
